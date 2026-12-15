@@ -147,9 +147,7 @@ radial-gradient(ellipse at 50% 40%,rgba(111,88,225,.2),transparent 65%),
 linear-gradient(180deg,#0d1122,#090b18);
 }
 
-.hero-content{
-padding:85px 15px;
-}
+.hero-content{padding:85px 15px}
 
 .eyebrow,.section-label{
 display:block;
@@ -190,7 +188,7 @@ flex-wrap:wrap;
 gap:12px;
 }
 
-/* SECTION GUIDE */
+/* GUIDE */
 
 .guide{
 padding:30px 0;
@@ -233,10 +231,7 @@ transform:translateY(-2px);
 
 /* INTRO */
 
-.intro{
-padding:45px 0;
-text-align:center;
-}
+.intro{padding:45px 0;text-align:center}
 
 .intro p{
 max-width:760px;
@@ -338,15 +333,11 @@ overflow:hidden;
 transition:.3s;
 }
 
-.project-card:hover,
-.project-card.open{
+.project-card:hover,.project-card.open{
 border-color:rgba(147,130,255,.55);
 }
 
-.project-top{
-padding:24px;
-cursor:pointer;
-}
+.project-top{padding:24px;cursor:pointer}
 
 .project-symbol{
 width:47px;
@@ -407,9 +398,7 @@ font-size:18px;
 transition:.3s;
 }
 
-.project-card.open .project-arrow{
-transform:rotate(180deg);
-}
+.project-card.open .project-arrow{transform:rotate(180deg)}
 
 .price-summary{
 padding-top:10px;
@@ -445,9 +434,7 @@ overflow:hidden;
 transition:max-height .5s ease;
 }
 
-.project-card.open .project-details{
-max-height:1200px;
-}
+.project-card.open .project-details{max-height:1200px}
 
 .details-inner{
 padding:20px 24px 24px;
@@ -576,35 +563,70 @@ margin-bottom:14px;
 
 .about-content strong{color:var(--secondary)}
 
+/* TEAM */
+
+.team-grid{
+display:grid;
+grid-template-columns:repeat(2,minmax(0,1fr));
+gap:16px;
+max-width:590px;
+margin:25px auto 0;
+}
+
 .founder-card{
-display:inline-flex;
+display:flex;
 align-items:center;
 gap:14px;
-padding:14px 22px;
-margin-top:18px;
+width:100%;
+min-width:0;
+padding:17px;
 border:1px solid var(--border);
 background:var(--surface);
-border-radius:12px;
+border-radius:14px;
 text-align:start;
+transition:.3s;
+}
+
+.founder-card:hover{
+border-color:rgba(147,130,255,.55);
+transform:translateY(-4px);
 }
 
 .founder-avatar{
-width:43px;
-height:43px;
-border-radius:11px;
+width:48px;
+height:48px;
+flex-shrink:0;
+border-radius:13px;
 display:grid;
 place-items:center;
 background:var(--gradient);
 font-family:"Inter",sans-serif;
 font-weight:900;
+font-size:19px;
 }
+
+.founder-info{min-width:0}
 
 .founder-card h3{
-font-family:"Inter",sans-serif;
-font-size:14px;
+font-family:"Inter","Vazirmatn",sans-serif;
+font-size:15px;
 }
 
-.founder-card p{font-size:10px;margin:0}
+.founder-card p{
+font-size:10px;
+margin:3px 0 0;
+line-height:1.9;
+}
+
+.team-role{
+display:inline-block;
+margin-top:6px;
+padding:3px 8px;
+border-radius:6px;
+background:rgba(147,130,255,.1);
+color:var(--secondary);
+font-size:9px;
+}
 
 .brand-statement{
 font-family:"Inter",sans-serif;
@@ -751,13 +773,31 @@ section.content-section{padding:60px 0}
 .projects-grid,
 .process-grid{grid-template-columns:1fr}
 
+.team-grid{gap:10px}
+
+.founder-card{
+padding:12px 9px;
+gap:9px;
+}
+
+.founder-avatar{
+width:39px;
+height:39px;
+font-size:16px;
+}
+
+.founder-card h3{font-size:13px}
+.founder-card p{font-size:9px}
+.team-role{font-size:8px}
+
 .contact-box{padding:27px 14px}
-
 .contact-link{width:100%;min-width:0}
-
 .guide-links{gap:7px}
-
 .guide-links a{padding:8px 11px;font-size:10px}
+}
+
+@media(max-width:370px){
+.team-grid{grid-template-columns:1fr}
 }
 
 @media(prefers-reduced-motion:reduce){
@@ -847,30 +887,11 @@ data-en="Explore the Website">
 
 <div class="guide-links">
 
-<a href="#services">
-<span>✦</span>
-<span data-fa="خدمات" data-en="Services">خدمات</span>
-</a>
-
-<a href="#projects">
-<span>▣</span>
-<span data-fa="محصولات" data-en="Products">محصولات</span>
-</a>
-
-<a href="#process">
-<span>↗</span>
-<span data-fa="نحوه سفارش" data-en="Ordering Guide">نحوه سفارش</span>
-</a>
-
-<a href="#about">
-<span>◈</span>
-<span data-fa="درباره ما" data-en="About Us">درباره ما</span>
-</a>
-
-<a href="#contact">
-<span>✉</span>
-<span data-fa="راه‌های ارتباطی" data-en="Contact">راه‌های ارتباطی</span>
-</a>
+<a href="#services"><span>✦</span><span data-fa="خدمات" data-en="Services">خدمات</span></a>
+<a href="#projects"><span>▣</span><span data-fa="محصولات" data-en="Products">محصولات</span></a>
+<a href="#process"><span>↗</span><span data-fa="نحوه سفارش" data-en="Ordering Guide">نحوه سفارش</span></a>
+<a href="#about"><span>◈</span><span data-fa="درباره ما" data-en="About Us">درباره ما</span></a>
+<a href="#contact"><span>✉</span><span data-fa="راه‌های ارتباطی" data-en="Contact">راه‌های ارتباطی</span></a>
 
 </div>
 </div>
@@ -896,20 +917,9 @@ data-en="At DRIGO, we focus on <strong>simplicity, quality and practical value</
 <div class="container">
 
 <div class="section-heading">
-<span class="section-label"
-data-fa="حوزه فعالیت"
-data-en="WHAT WE DO">حوزه فعالیت</span>
-
-<h2 data-fa="خدمات و <span>فعالیت‌ها</span>"
-data-en="Our <span>Services</span>">
-خدمات و <span>فعالیت‌ها</span>
-</h2>
-
-<p
-data-fa="حوزه‌های اصلی فعالیت DRIGO در دنیای فناوری و محصولات دیجیتال."
-data-en="The main areas of DRIGO's work in technology and digital products.">
-حوزه‌های اصلی فعالیت DRIGO در دنیای فناوری و محصولات دیجیتال.
-</p>
+<span class="section-label" data-fa="حوزه فعالیت" data-en="WHAT WE DO">حوزه فعالیت</span>
+<h2 data-fa="خدمات و <span>فعالیت‌ها</span>" data-en="Our <span>Services</span>">خدمات و <span>فعالیت‌ها</span></h2>
+<p data-fa="حوزه‌های اصلی فعالیت DRIGO در دنیای فناوری و محصولات دیجیتال." data-en="The main areas of DRIGO's work in technology and digital products.">حوزه‌های اصلی فعالیت DRIGO در دنیای فناوری و محصولات دیجیتال.</p>
 </div>
 
 <div class="services-grid">
@@ -917,55 +927,37 @@ data-en="The main areas of DRIGO's work in technology and digital products.">
 <article class="service-card reveal">
 <div class="service-icon">🌐</div>
 <h3 data-fa="طراحی و توسعه وب" data-en="Web Development">طراحی و توسعه وب</h3>
-<p data-fa="طراحی وب‌سایت‌های مدرن، واکنش‌گرا و متناسب با هویت هر برند."
-data-en="Modern, responsive websites tailored to each brand.">
-طراحی وب‌سایت‌های مدرن، واکنش‌گرا و متناسب با هویت هر برند.
-</p>
+<p data-fa="طراحی وب‌سایت‌های مدرن، واکنش‌گرا و متناسب با هویت هر برند." data-en="Modern, responsive websites tailored to each brand.">طراحی وب‌سایت‌های مدرن، واکنش‌گرا و متناسب با هویت هر برند.</p>
 </article>
 
 <article class="service-card reveal">
 <div class="service-icon">🤖</div>
 <h3 data-fa="ربات‌های تلگرام" data-en="Telegram Bots">ربات‌های تلگرام</h3>
-<p data-fa="ساخت ربات‌های اختصاصی برای مدیریت، خودکارسازی و ارائه خدمات."
-data-en="Custom Telegram bots for management, automation and services.">
-ساخت ربات‌های اختصاصی برای مدیریت، خودکارسازی و ارائه خدمات.
-</p>
+<p data-fa="ساخت ربات‌های اختصاصی برای مدیریت، خودکارسازی و ارائه خدمات." data-en="Custom Telegram bots for management, automation and services.">ساخت ربات‌های اختصاصی برای مدیریت، خودکارسازی و ارائه خدمات.</p>
 </article>
 
 <article class="service-card reveal">
 <div class="service-icon">⚙️</div>
 <h3 data-fa="توسعه نرم‌افزار" data-en="Software Development">توسعه نرم‌افزار</h3>
-<p data-fa="طراحی ابزارها و راهکارهای نرم‌افزاری بر اساس نیاز کاربران."
-data-en="Developing software tools and solutions based on user needs.">
-طراحی ابزارها و راهکارهای نرم‌افزاری بر اساس نیاز کاربران.
-</p>
+<p data-fa="طراحی ابزارها و راهکارهای نرم‌افزاری بر اساس نیاز کاربران." data-en="Developing software tools and solutions based on user needs.">طراحی ابزارها و راهکارهای نرم‌افزاری بر اساس نیاز کاربران.</p>
 </article>
 
 <article class="service-card reveal">
 <div class="service-icon">💻</div>
 <h3 data-fa="محصولات دیجیتال" data-en="Digital Products">محصولات دیجیتال</h3>
-<p data-fa="خلق و عرضه محصولات کاربردی و ابزارهای دیجیتال."
-data-en="Creating and offering practical digital products and tools.">
-خلق و عرضه محصولات کاربردی و ابزارهای دیجیتال.
-</p>
+<p data-fa="خلق و عرضه محصولات کاربردی و ابزارهای دیجیتال." data-en="Creating and offering practical digital products and tools.">خلق و عرضه محصولات کاربردی و ابزارهای دیجیتال.</p>
 </article>
 
 <article class="service-card reveal">
 <div class="service-icon">⚡</div>
 <h3 data-fa="خودکارسازی" data-en="Automation">خودکارسازی</h3>
-<p data-fa="ساده‌سازی فرآیندها و کاهش فعالیت‌های تکراری با سیستم‌های خودکار."
-data-en="Simplifying workflows and reducing repetitive tasks through automation.">
-ساده‌سازی فرآیندها و کاهش فعالیت‌های تکراری با سیستم‌های خودکار.
-</p>
+<p data-fa="ساده‌سازی فرآیندها و کاهش فعالیت‌های تکراری با سیستم‌های خودکار." data-en="Simplifying workflows and reducing repetitive tasks through automation.">ساده‌سازی فرآیندها و کاهش فعالیت‌های تکراری با سیستم‌های خودکار.</p>
 </article>
 
 <article class="service-card reveal">
 <div class="service-icon">✨</div>
 <h3 data-fa="راهکارهای اختصاصی" data-en="Custom Solutions">راهکارهای اختصاصی</h3>
-<p data-fa="توسعه راهکارهای دیجیتال متناسب با نیاز و هدف هر پروژه."
-data-en="Building digital solutions tailored to each project's goals.">
-توسعه راهکارهای دیجیتال متناسب با نیاز و هدف هر پروژه.
-</p>
+<p data-fa="توسعه راهکارهای دیجیتال متناسب با نیاز و هدف هر پروژه." data-en="Building digital solutions tailored to each project's goals.">توسعه راهکارهای دیجیتال متناسب با نیاز و هدف هر پروژه.</p>
 </article>
 
 </div>
@@ -978,20 +970,9 @@ data-en="Building digital solutions tailored to each project's goals.">
 <div class="container">
 
 <div class="section-heading">
-<span class="section-label"
-data-fa="محصولات ما"
-data-en="OUR PRODUCTS">محصولات ما</span>
-
-<h2 data-fa="پروژه‌ها و <span>محصولات</span>"
-data-en="Projects & <span>Products</span>">
-پروژه‌ها و <span>محصولات</span>
-</h2>
-
-<p
-data-fa="برای مشاهده قابلیت‌های هر محصول، روی دکمه آن کلیک کنید."
-data-en="Select a product to explore its features and details.">
-برای مشاهده قابلیت‌های هر محصول، روی دکمه آن کلیک کنید.
-</p>
+<span class="section-label" data-fa="محصولات ما" data-en="OUR PRODUCTS">محصولات ما</span>
+<h2 data-fa="پروژه‌ها و <span>محصولات</span>" data-en="Projects & <span>Products</span>">پروژه‌ها و <span>محصولات</span></h2>
+<p data-fa="برای مشاهده قابلیت‌های هر محصول، روی دکمه آن کلیک کنید." data-en="Select a product to explore its features and details.">برای مشاهده قابلیت‌های هر محصول، روی دکمه آن کلیک کنید.</p>
 </div>
 
 <div class="projects-grid">
@@ -999,27 +980,14 @@ data-en="Select a product to explore its features and details.">
 <!-- MANGAFLOW -->
 
 <article class="project-card reveal">
-
 <div class="project-top">
 <div class="project-symbol">📚</div>
-
 <div class="project-name">MangaFlow</div>
-
-<div class="project-category"
-data-fa="مدیریت تیم‌های مانهوا و مانگا"
-data-en="Manga & Manhwa Team Management">
-مدیریت تیم‌های مانهوا و مانگا
-</div>
-
-<p class="project-description"
-data-fa="یک ربات تخصصی تلگرام برای مدیریت و هماهنگی فعالیت تیم‌های ادیت و ترجمه مانهوا و مانگا، همراه با امکانات ویژه برای خوانندگان."
-data-en="A specialized Telegram bot for managing manga and manhwa editing and translation teams, with additional features for readers.">
-یک ربات تخصصی تلگرام برای مدیریت و هماهنگی فعالیت تیم‌های ادیت و ترجمه مانهوا و مانگا، همراه با امکانات ویژه برای خوانندگان.
-</p>
+<div class="project-category" data-fa="مدیریت تیم‌های مانهوا و مانگا" data-en="Manga & Manhwa Team Management">مدیریت تیم‌های مانهوا و مانگا</div>
+<p class="project-description" data-fa="یک ربات تخصصی تلگرام برای مدیریت و هماهنگی فعالیت تیم‌های ادیت و ترجمه مانهوا و مانگا، همراه با امکانات ویژه برای خوانندگان." data-en="A specialized Telegram bot for managing manga and manhwa editing and translation teams, with additional features for readers.">یک ربات تخصصی تلگرام برای مدیریت و هماهنگی فعالیت تیم‌های ادیت و ترجمه مانهوا و مانگا، همراه با امکانات ویژه برای خوانندگان.</p>
 </div>
 
 <div class="project-bottom">
-
 <button class="project-toggle" type="button" aria-expanded="false">
 <span data-fa="مشاهده قابلیت‌ها" data-en="Explore Features">مشاهده قابلیت‌ها</span>
 <span class="project-arrow">⌄</span>
@@ -1032,20 +1000,13 @@ data-en="A specialized Telegram bot for managing manga and manhwa editing and tr
 <strong data-fa="دائمی: ۶۰۰ استارز" data-en="Lifetime: 600 Stars">دائمی: ۶۰۰ استارز</strong>
 </div>
 </div>
-
 </div>
 
 <div class="project-details">
 <div class="details-inner">
-
-<div class="details-title"
-data-fa="قابلیت‌های مانگافلو"
-data-en="MangaFlow Features">
-قابلیت‌های مانگافلو
-</div>
+<div class="details-title" data-fa="قابلیت‌های مانگافلو" data-en="MangaFlow Features">قابلیت‌های مانگافلو</div>
 
 <ul class="feature-list">
-
 <li data-fa="چک‌لیست و مدیریت مراحل انجام کار" data-en="Work checklists and task stages">چک‌لیست و مدیریت مراحل انجام کار</li>
 <li data-fa="ثبت و پیگیری مهلت تحویل پروژه‌ها" data-en="Deadline creation and tracking">ثبت و پیگیری مهلت تحویل پروژه‌ها</li>
 <li data-fa="آرشیو و مدیریت فایل‌ها" data-en="File archive and management">آرشیو و مدیریت فایل‌ها</li>
@@ -1055,36 +1016,18 @@ data-en="MangaFlow Features">
 <li data-fa="مدیریت اعضا و دسترسی‌ها" data-en="Team member and permission management">مدیریت اعضا و دسترسی‌ها</li>
 <li data-fa="دستیار رشد و تحلیل عملکرد تیم" data-en="Team growth and performance assistant">دستیار رشد و تحلیل عملکرد تیم</li>
 <li data-fa="امکانات امتیازدهی آثار برای خوانندگان" data-en="Reader rating features">امکانات امتیازدهی آثار برای خوانندگان</li>
-
 </ul>
 
 <div class="project-audience">
 <h4 data-fa="مناسب چه کسانی است؟" data-en="Who is it for?">مناسب چه کسانی است؟</h4>
-
-<p
-data-fa="• تیم‌های ادیت مانهوا و مانگا<br>• تیم‌های ترجمه مانهوا و مانگا<br>• مانگا‌خوان‌ها و مانهوا‌خوان‌ها برای استفاده از امکانات مخصوص خوانندگان"
-data-en="• Manga and manhwa editing teams<br>• Manga and manhwa translation teams<br>• Manga and manhwa readers for reader-specific features">
-• تیم‌های ادیت مانهوا و مانگا<br>
-• تیم‌های ترجمه مانهوا و مانگا<br>
-• مانگا‌خوان‌ها و مانهوا‌خوان‌ها برای استفاده از امکانات مخصوص خوانندگان
-</p>
+<p data-fa="• تیم‌های ادیت مانهوا و مانگا<br>• تیم‌های ترجمه مانهوا و مانگا<br>• مانگا‌خوان‌ها و مانهوا‌خوان‌ها برای استفاده از امکانات مخصوص خوانندگان" data-en="• Manga and manhwa editing teams<br>• Manga and manhwa translation teams<br>• Manga and manhwa readers for reader-specific features">• تیم‌های ادیت مانهوا و مانگا<br>• تیم‌های ترجمه مانهوا و مانگا<br>• مانگا‌خوان‌ها و مانهوا‌خوان‌ها برای استفاده از امکانات مخصوص خوانندگان</p>
 </div>
 
-<div class="project-notice"
-data-fa="مانگافلو در حال حاضر فقط به زبان فارسی ارائه می‌شود و نسخه انگلیسی آن هنوز در دسترس نیست."
-data-en="MangaFlow is currently available in Persian only. An English version is not available yet.">
-مانگافلو در حال حاضر فقط به زبان فارسی ارائه می‌شود و نسخه انگلیسی آن هنوز در دسترس نیست.
-</div>
+<div class="project-notice" data-fa="مانگافلو در حال حاضر فقط به زبان فارسی ارائه می‌شود و نسخه انگلیسی آن هنوز در دسترس نیست." data-en="MangaFlow is currently available in Persian only. An English version is not available yet.">مانگافلو در حال حاضر فقط به زبان فارسی ارائه می‌شود و نسخه انگلیسی آن هنوز در دسترس نیست.</div>
 
 <div class="project-action">
-<a href="https://t.me/Pard0is" target="_blank" rel="noopener noreferrer"
-class="btn"
-data-fa="اطلاعات بیشتر و ارتباط ←"
-data-en="More Information →">
-اطلاعات بیشتر و ارتباط ←
-</a>
+<a href="https://t.me/Pard0is" target="_blank" rel="noopener noreferrer" class="btn" data-fa="اطلاعات بیشتر و ارتباط ←" data-en="More Information →">اطلاعات بیشتر و ارتباط ←</a>
 </div>
-
 </div>
 </div>
 </article>
@@ -1092,27 +1035,14 @@ data-en="More Information →">
 <!-- CLEANZY -->
 
 <article class="project-card reveal">
-
 <div class="project-top">
 <div class="project-symbol">🧹</div>
-
 <div class="project-name">Cleanzy</div>
-
-<div class="project-category"
-data-fa="پردازش و پاک‌سازی تصاویر"
-data-en="Image Processing & Cleaning">
-پردازش و پاک‌سازی تصاویر
-</div>
-
-<p class="project-description"
-data-fa="ربات تلگرامی برای پیدا کردن و پاک‌سازی نواحی تصویری مطابق عکس نمونه و پردازش دسته‌ای فایل‌ها."
-data-en="A Telegram bot that detects and cleans matching image regions using a reference sample and processes multiple files.">
-ربات تلگرامی برای پیدا کردن و پاک‌سازی نواحی تصویری مطابق عکس نمونه و پردازش دسته‌ای فایل‌ها.
-</p>
+<div class="project-category" data-fa="پردازش و پاک‌سازی تصاویر" data-en="Image Processing & Cleaning">پردازش و پاک‌سازی تصاویر</div>
+<p class="project-description" data-fa="ربات تلگرامی برای پیدا کردن و پاک‌سازی نواحی تصویری مطابق عکس نمونه و پردازش دسته‌ای فایل‌ها." data-en="A Telegram bot that detects and cleans matching image regions using a reference sample and processes multiple files.">ربات تلگرامی برای پیدا کردن و پاک‌سازی نواحی تصویری مطابق عکس نمونه و پردازش دسته‌ای فایل‌ها.</p>
 </div>
 
 <div class="project-bottom">
-
 <button class="project-toggle" type="button" aria-expanded="false">
 <span data-fa="مشاهده قابلیت‌ها" data-en="Explore Features">مشاهده قابلیت‌ها</span>
 <span class="project-arrow">⌄</span>
@@ -1125,20 +1055,13 @@ data-en="A Telegram bot that detects and cleans matching image regions using a r
 <span data-fa="نسخه خصوصی و اختصاصی" data-en="Private version">نسخه خصوصی و اختصاصی</span>
 </div>
 </div>
-
 </div>
 
 <div class="project-details">
 <div class="details-inner">
-
-<div class="details-title"
-data-fa="قابلیت‌های کلینزی"
-data-en="Cleanzy Features">
-قابلیت‌های کلینزی
-</div>
+<div class="details-title" data-fa="قابلیت‌های کلینزی" data-en="Cleanzy Features">قابلیت‌های کلینزی</div>
 
 <ul class="feature-list">
-
 <li data-fa="تشخیص نواحی مشابه با استفاده از عکس نمونه" data-en="Detecting matching regions using a reference image">تشخیص نواحی مشابه با استفاده از عکس نمونه</li>
 <li data-fa="پردازش تصاویر با اندازه‌ها و مقیاس‌های متفاوت" data-en="Processing images at different scales">پردازش تصاویر با اندازه‌ها و مقیاس‌های متفاوت</li>
 <li data-fa="پشتیبانی از فرمت‌های JPG، PNG، WEBP، BMP و TIFF" data-en="Supports JPG, PNG, WEBP, BMP and TIFF">پشتیبانی از فرمت‌های JPG، PNG، WEBP، BMP و TIFF</li>
@@ -1147,34 +1070,18 @@ data-en="Cleanzy Features">
 <li data-fa="پردازش هم‌زمان چند فایل" data-en="Parallel processing of multiple files">پردازش هم‌زمان چند فایل</li>
 <li data-fa="بسته‌بندی خروجی چندفایلی در فایل ZIP" data-en="Multiple outputs bundled into a ZIP archive">بسته‌بندی خروجی چندفایلی در فایل ZIP</li>
 <li data-fa="مدیریت فایل‌های موقت و حذف خودکار آن‌ها" data-en="Automatic temporary file cleanup">مدیریت فایل‌های موقت و حذف خودکار آن‌ها</li>
-
 </ul>
 
 <div class="project-audience">
 <h4 data-fa="مناسب چه کسانی است؟" data-en="Who is it for?">مناسب چه کسانی است؟</h4>
-
-<p
-data-fa="کاربرانی که می‌خواهند فایل‌های تصویری خود را بر اساس یک نمونه مشخص پردازش کنند."
-data-en="Users who need to process their image files based on a specific reference sample.">
-کاربرانی که می‌خواهند فایل‌های تصویری خود را بر اساس یک نمونه مشخص پردازش کنند.
-</p>
+<p data-fa="کاربرانی که می‌خواهند فایل‌های تصویری خود را بر اساس یک نمونه مشخص پردازش کنند." data-en="Users who need to process their image files based on a specific reference sample.">کاربرانی که می‌خواهند فایل‌های تصویری خود را بر اساس یک نمونه مشخص پردازش کنند.</p>
 </div>
 
-<div class="project-notice"
-data-fa="حداکثر حجم هر فایل ۱۹ مگابایت است. این محصول برای حذف واترمارک، نشان مالکیت یا اطلاعات انتساب دیگران طراحی نشده است."
-data-en="Maximum file size: 19 MB. Cleanzy is not designed to remove watermarks, ownership marks or attribution belonging to others.">
-حداکثر حجم هر فایل ۱۹ مگابایت است. این محصول برای حذف واترمارک، نشان مالکیت یا اطلاعات انتساب دیگران طراحی نشده است.
-</div>
+<div class="project-notice" data-fa="حداکثر حجم هر فایل ۱۹ مگابایت است. این محصول برای حذف واترمارک، نشان مالکیت یا اطلاعات انتساب دیگران طراحی نشده است." data-en="Maximum file size: 19 MB. Cleanzy is not designed to remove watermarks, ownership marks or attribution belonging to others.">حداکثر حجم هر فایل ۱۹ مگابایت است. این محصول برای حذف واترمارک، نشان مالکیت یا اطلاعات انتساب دیگران طراحی نشده است.</div>
 
 <div class="project-action">
-<a href="https://t.me/Pard0is" target="_blank" rel="noopener noreferrer"
-class="btn"
-data-fa="سفارش و دریافت اطلاعات ←"
-data-en="Order & Contact →">
-سفارش و دریافت اطلاعات ←
-</a>
+<a href="https://t.me/Pard0is" target="_blank" rel="noopener noreferrer" class="btn" data-fa="سفارش و دریافت اطلاعات ←" data-en="Order & Contact →">سفارش و دریافت اطلاعات ←</a>
 </div>
-
 </div>
 </div>
 </article>
@@ -1189,20 +1096,9 @@ data-en="Order & Contact →">
 <div class="container">
 
 <div class="section-heading">
-<span class="section-label"
-data-fa="راهنمای سفارش"
-data-en="HOW IT WORKS">راهنمای سفارش</span>
-
-<h2 data-fa="مراحل <span>همکاری</span>"
-data-en="How to <span>Work Together</span>">
-مراحل <span>همکاری</span>
-</h2>
-
-<p
-data-fa="برای دریافت اطلاعات، ثبت سفارش یا شروع همکاری این مراحل را دنبال کنید."
-data-en="Follow these simple steps to get information, place an order or start a collaboration.">
-برای دریافت اطلاعات، ثبت سفارش یا شروع همکاری این مراحل را دنبال کنید.
-</p>
+<span class="section-label" data-fa="راهنمای سفارش" data-en="HOW IT WORKS">راهنمای سفارش</span>
+<h2 data-fa="مراحل <span>همکاری</span>" data-en="How to <span>Work Together</span>">مراحل <span>همکاری</span></h2>
+<p data-fa="برای دریافت اطلاعات، ثبت سفارش یا شروع همکاری این مراحل را دنبال کنید." data-en="Follow these simple steps to get information, place an order or start a collaboration.">برای دریافت اطلاعات، ثبت سفارش یا شروع همکاری این مراحل را دنبال کنید.</p>
 </div>
 
 <div class="process-grid">
@@ -1210,37 +1106,25 @@ data-en="Follow these simple steps to get information, place an order or start a
 <article class="process-card reveal">
 <div class="process-number">01</div>
 <h3 data-fa="انتخاب محصول یا خدمت" data-en="Choose a Product or Service">انتخاب محصول یا خدمت</h3>
-<p data-fa="محصول یا خدمت موردنظر خود را انتخاب کنید و قابلیت‌ها و قیمت آن را بررسی کنید."
-data-en="Choose a product or service and review its features and price.">
-محصول یا خدمت موردنظر خود را انتخاب کنید و قابلیت‌ها و قیمت آن را بررسی کنید.
-</p>
+<p data-fa="محصول یا خدمت موردنظر خود را انتخاب کنید و قابلیت‌ها و قیمت آن را بررسی کنید." data-en="Choose a product or service and review its features and price.">محصول یا خدمت موردنظر خود را انتخاب کنید و قابلیت‌ها و قیمت آن را بررسی کنید.</p>
 </article>
 
 <article class="process-card reveal">
 <div class="process-number">02</div>
 <h3 data-fa="ارسال پیام" data-en="Send a Message">ارسال پیام</h3>
-<p data-fa="از طریق تلگرام یا ایمیل، درخواست و پرسش خود را ارسال کنید."
-data-en="Send your request or questions through Telegram or email.">
-از طریق تلگرام یا ایمیل، درخواست و پرسش خود را ارسال کنید.
-</p>
+<p data-fa="از طریق تلگرام یا ایمیل، درخواست و پرسش خود را ارسال کنید." data-en="Send your request or questions through Telegram or email.">از طریق تلگرام یا ایمیل، درخواست و پرسش خود را ارسال کنید.</p>
 </article>
 
 <article class="process-card reveal">
 <div class="process-number">03</div>
 <h3 data-fa="بررسی درخواست" data-en="Request Review">بررسی درخواست</h3>
-<p data-fa="جزئیات درخواست بررسی می‌شود و اطلاعات موردنیاز در اختیارتان قرار می‌گیرد."
-data-en="Your requirements will be reviewed and the necessary information provided.">
-جزئیات درخواست بررسی می‌شود و اطلاعات موردنیاز در اختیارتان قرار می‌گیرد.
-</p>
+<p data-fa="جزئیات درخواست بررسی می‌شود و اطلاعات موردنیاز در اختیارتان قرار می‌گیرد." data-en="Your requirements will be reviewed and the necessary information provided.">جزئیات درخواست بررسی می‌شود و اطلاعات موردنیاز در اختیارتان قرار می‌گیرد.</p>
 </article>
 
 <article class="process-card reveal">
 <div class="process-number">04</div>
 <h3 data-fa="هماهنگی نهایی" data-en="Final Arrangement">هماهنگی نهایی</h3>
-<p data-fa="پس از توافق درباره جزئیات، مراحل بعدی و نحوه دریافت محصول هماهنگ می‌شود."
-data-en="Once the details are agreed upon, the next steps and delivery will be arranged.">
-پس از توافق درباره جزئیات، مراحل بعدی و نحوه دریافت محصول هماهنگ می‌شود.
-</p>
+<p data-fa="پس از توافق درباره جزئیات، مراحل بعدی و نحوه دریافت محصول هماهنگ می‌شود." data-en="Once the details are agreed upon, the next steps and delivery will be arranged.">پس از توافق درباره جزئیات، مراحل بعدی و نحوه دریافت محصول هماهنگ می‌شود.</p>
 </article>
 
 </div>
@@ -1253,42 +1137,39 @@ data-en="Once the details are agreed upon, the next steps and delivery will be a
 <div class="container">
 
 <div class="section-heading">
-<span class="section-label"
-data-fa="درباره برند"
-data-en="ABOUT DRIGO">درباره برند</span>
-
-<h2 data-fa="درباره <span>DRIGO</span>"
-data-en="About <span>DRIGO</span>">
-درباره <span>DRIGO</span>
-</h2>
-
-<p
-data-fa="یک برند مستقل با تمرکز بر ساخت محصولات دیجیتال کاربردی."
-data-en="An independent brand focused on practical digital products.">
-یک برند مستقل با تمرکز بر ساخت محصولات دیجیتال کاربردی.
-</p>
+<span class="section-label" data-fa="درباره برند" data-en="ABOUT DRIGO">درباره برند</span>
+<h2 data-fa="درباره <span>DRIGO</span>" data-en="About <span>DRIGO</span>">درباره <span>DRIGO</span></h2>
+<p data-fa="یک برند مستقل با تمرکز بر ساخت محصولات دیجیتال کاربردی." data-en="An independent brand focused on practical digital products.">یک برند مستقل با تمرکز بر ساخت محصولات دیجیتال کاربردی.</p>
 </div>
 
 <div class="about-content">
 
-<p
-data-fa="DRIGO یک برند شخصی و مستقل در حوزه فناوری است که با هدف طراحی و توسعه محصولات دیجیتال شکل گرفته است. فعالیت‌های آن شامل توسعه وب، ساخت ربات‌های تلگرام و تولید ابزارهای نرم‌افزاری است."
-data-en="DRIGO is an independent personal technology brand focused on designing and developing digital products, including websites, Telegram bots and software tools.">
-DRIGO یک برند شخصی و مستقل در حوزه فناوری است که با هدف طراحی و توسعه محصولات دیجیتال شکل گرفته است. فعالیت‌های آن شامل توسعه وب، ساخت ربات‌های تلگرام و تولید ابزارهای نرم‌افزاری است.
-</p>
+<p data-fa="DRIGO یک برند شخصی و مستقل در حوزه فناوری است که با هدف طراحی و توسعه محصولات دیجیتال شکل گرفته است. فعالیت‌های آن شامل توسعه وب، ساخت ربات‌های تلگرام و تولید ابزارهای نرم‌افزاری است." data-en="DRIGO is an independent personal technology brand focused on designing and developing digital products, including websites, Telegram bots and software tools.">DRIGO یک برند شخصی و مستقل در حوزه فناوری است که با هدف طراحی و توسعه محصولات دیجیتال شکل گرفته است. فعالیت‌های آن شامل توسعه وب، ساخت ربات‌های تلگرام و تولید ابزارهای نرم‌افزاری است.</p>
 
-<p
-data-fa="فلسفه این برند بر پایه <strong>سادگی در طراحی، دقت در اجرا و کاربرد واقعی</strong> است؛ محصولاتی که علاوه بر ظاهر حرفه‌ای، برای کاربران ارزش عملی ایجاد کنند."
-data-en="Its philosophy is built on <strong>simplicity in design, precision in execution and practical value</strong> — creating products that offer more than just a professional appearance.">
-فلسفه این برند بر پایه <strong>سادگی در طراحی، دقت در اجرا و کاربرد واقعی</strong> است؛ محصولاتی که علاوه بر ظاهر حرفه‌ای، برای کاربران ارزش عملی ایجاد کنند.
-</p>
+<p data-fa="فلسفه این برند بر پایه <strong>سادگی در طراحی، دقت در اجرا و کاربرد واقعی</strong> است؛ محصولاتی که علاوه بر ظاهر حرفه‌ای، برای کاربران ارزش عملی ایجاد کنند." data-en="Its philosophy is built on <strong>simplicity in design, precision in execution and practical value</strong> — creating products that offer more than just a professional appearance.">فلسفه این برند بر پایه <strong>سادگی در طراحی، دقت در اجرا و کاربرد واقعی</strong> است؛ محصولاتی که علاوه بر ظاهر حرفه‌ای، برای کاربران ارزش عملی ایجاد کنند.</p>
+
+<!-- TEAM MEMBERS -->
+
+<div class="team-grid">
 
 <div class="founder-card">
 <div class="founder-avatar">P</div>
-<div>
+<div class="founder-info">
 <h3>Pardis.n</h3>
 <p data-fa="بنیان‌گذار و سازنده DRIGO" data-en="Founder & Creator of DRIGO">بنیان‌گذار و سازنده DRIGO</p>
+<span class="team-role" data-fa="مدیریت و توسعه" data-en="Management & Development">مدیریت و توسعه</span>
 </div>
+</div>
+
+<div class="founder-card">
+<div class="founder-avatar">T</div>
+<div class="founder-info">
+<h3>Takashi</h3>
+<p data-fa="مدیر بازاریابی و تبلیغات" data-en="Marketing & Advertising Manager">مدیر بازاریابی و تبلیغات</p>
+<span class="team-role" data-fa="تیم بازاریابی" data-en="Marketing Team">تیم بازاریابی</span>
+</div>
+</div>
+
 </div>
 
 <div class="brand-statement">
@@ -1305,53 +1186,31 @@ BEYOND IDEAS. INTO INNOVATION.
 <div class="container">
 
 <div class="section-heading">
-<span class="section-label"
-data-fa="راه‌های ارتباطی"
-data-en="GET IN TOUCH">راه‌های ارتباطی</span>
-
-<h2 data-fa="ارتباط با <span>DRIGO</span>"
-data-en="Contact <span>DRIGO</span>">
-ارتباط با <span>DRIGO</span>
-</h2>
-
-<p
-data-fa="برای دریافت اطلاعات محصولات، ثبت سفارش یا گفت‌وگو درباره همکاری از راه‌های زیر استفاده کنید."
-data-en="For product information, orders or collaboration inquiries, use the contact methods below.">
-برای دریافت اطلاعات محصولات، ثبت سفارش یا گفت‌وگو درباره همکاری از راه‌های زیر استفاده کنید.
-</p>
+<span class="section-label" data-fa="راه‌های ارتباطی" data-en="GET IN TOUCH">راه‌های ارتباطی</span>
+<h2 data-fa="ارتباط با <span>DRIGO</span>" data-en="Contact <span>DRIGO</span>">ارتباط با <span>DRIGO</span></h2>
+<p data-fa="برای دریافت اطلاعات محصولات، ثبت سفارش یا گفت‌وگو درباره همکاری از راه‌های زیر استفاده کنید." data-en="For product information, orders or collaboration inquiries, use the contact methods below.">برای دریافت اطلاعات محصولات، ثبت سفارش یا گفت‌وگو درباره همکاری از راه‌های زیر استفاده کنید.</p>
 </div>
 
 <div class="contact-box">
 
 <h3 data-fa="در ارتباط باشیم." data-en="Let's Connect.">در ارتباط باشیم.</h3>
-
-<p data-fa="روش ارتباطی موردنظرتان را انتخاب کنید."
-data-en="Choose your preferred contact method.">
-روش ارتباطی موردنظرتان را انتخاب کنید.
-</p>
+<p data-fa="روش ارتباطی موردنظرتان را انتخاب کنید." data-en="Choose your preferred contact method.">روش ارتباطی موردنظرتان را انتخاب کنید.</p>
 
 <div class="contact-links">
 
-<a class="contact-link"
-href="mailto:contact.drigo@gmail.com?subject=DRIGO%20Inquiry">
+<a class="contact-link" href="mailto:contact.drigo@gmail.com?subject=DRIGO%20Inquiry">
 <span>✉️</span>
 <span>contact.drigo@gmail.com</span>
 </a>
 
-<a class="contact-link"
-href="https://t.me/Pard0is"
-target="_blank" rel="noopener noreferrer">
+<a class="contact-link" href="https://t.me/Pard0is" target="_blank" rel="noopener noreferrer">
 <span>✈️</span>
 <span>@Pard0is — Telegram</span>
 </a>
 
 </div>
 
-<div class="contact-extra"
-data-fa="ارتباط مستقیم با سازنده"
-data-en="Direct communication with the founder">
-ارتباط مستقیم با سازنده
-</div>
+<div class="contact-extra" data-fa="ارتباط مستقیم با سازنده" data-en="Direct communication with the founder">ارتباط مستقیم با سازنده</div>
 
 </div>
 </div>
@@ -1366,17 +1225,11 @@ data-en="Direct communication with the founder">
 
 <div class="footer-logo">DRIGO.</div>
 
-<p data-fa="فراتر از ایده‌ها؛ در مسیر نوآوری."
-data-en="Beyond Ideas. Into Innovation.">
-فراتر از ایده‌ها؛ در مسیر نوآوری.
-</p>
+<p data-fa="فراتر از ایده‌ها؛ در مسیر نوآوری." data-en="Beyond Ideas. Into Innovation.">فراتر از ایده‌ها؛ در مسیر نوآوری.</p>
 
 <p>
 © <span id="year">2026</span> DRIGO.
-<span data-fa="تمامی حقوق محفوظ است."
-data-en="All Rights Reserved.">
-تمامی حقوق محفوظ است.
-</span>
+<span data-fa="تمامی حقوق محفوظ است." data-en="All Rights Reserved.">تمامی حقوق محفوظ است.</span>
 </p>
 
 </div>
@@ -1428,10 +1281,10 @@ localStorage.setItem("drigo-language",language);
 
 }
 
+/* LANGUAGE BUTTON */
+
 languageBtn.addEventListener("click",()=>{
-
 setLanguage(currentLanguage==="fa"?"en":"fa");
-
 });
 
 /* PROJECT ACCORDION */
@@ -1471,7 +1324,6 @@ menuBtn.addEventListener("click",()=>{
 const opened=navLinks.classList.toggle("active");
 
 menuBtn.textContent=opened?"✕":"☰";
-
 menuBtn.setAttribute("aria-expanded",String(opened));
 
 });
