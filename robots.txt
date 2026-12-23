@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://npardis41-lgtm.github.io/drigo-portfolio/sitemap.xml
