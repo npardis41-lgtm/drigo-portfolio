@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#086BFF"/><stop offset=".58" stop-color="#00BFFF"/><stop offset="1" stop-color="#00D9E8"/></linearGradient></defs>
+<rect width="1200" height="630" fill="#050D20"/><circle cx="970" cy="150" r="250" fill="#086BFF" opacity=".12"/><circle cx="180" cy="560" r="280" fill="#00D9E8" opacity=".08"/>
+<path fill="url(#g)" d="M345 145h78c74 0 124 48 124 117 0 74-53 128-131 128H361l67-67h18c35 0 58-23 58-59 0-33-22-53-58-53h-40l-61-66Z"/>
+<path fill="#050D20" d="m345 145 61 66h-58l-64-66h61Zm-65 116h119l-73 74h-46v-74Z"/><path fill="url(#g)" d="M280 261h119l-73 74h-46v-74Z"/>
+<text x="650" y="285" fill="#F1F6FF" font-family="Arial,sans-serif" font-weight="700" font-size="94" letter-spacing="8">DRIGO</text>
+<text x="656" y="350" fill="#00D9E8" font-family="Arial,sans-serif" font-size="25" letter-spacing="8">IDEAS INTO REALITY.</text>
+</svg>

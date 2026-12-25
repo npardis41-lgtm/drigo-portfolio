@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="DRIGO mark">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#086BFF"/><stop offset=".58" stop-color="#00BFFF"/><stop offset="1" stop-color="#00D9E8"/></linearGradient></defs>
+<path fill="url(#g)" d="M18 10h47c31 0 52 20 52 49 0 31-22 55-55 55H28l31-31h8c15 0 25-9 25-23 0-13-9-21-25-21H47L18 10Z"/>
+<path fill="#050D20" d="M18 10h29l29 29H54L18 10Zm-1 48h49L36 89H17V58Z"/>
+<path fill="url(#g)" d="M17 58h49L36 89H17V58Z"/>
+</svg>
