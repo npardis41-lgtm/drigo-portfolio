@@ -222,3 +222,6 @@ main,.site-footer{position:relative;z-index:1}
   .hero-actions .snowman-left>.button-snowman{left:18%;}
   .hero-actions .snowman-right>.button-snowman{right:16%;}
 }
+.button-snowman {
+    display: none !important;
+}
